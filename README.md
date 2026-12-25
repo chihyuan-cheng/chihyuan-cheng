@@ -20,7 +20,6 @@ My research focuses on **open-weight Vision-Language Models (VLMs)**, **3D visio
 
 - **Rank 1 / 91** — Department of Applied Artificial Intelligence, Ming Chuan University (`96.69/100`)
 - **Bronze Medal** — ICPC Taiwan PUPC 2026
-- **2nd Place** — Taiwan National AI Autonomous Track Car Challenge (University Division)
 
 ---
 
